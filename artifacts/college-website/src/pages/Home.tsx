@@ -122,7 +122,7 @@ export default function Home() {
                   </li>
                 ))}
               </ul>
-              <Link href="/about">
+              <Link href="/alumni">
                 <Button variant="outline" className="rounded-full px-6 hover-elevate">
                   Read Our Story
                 </Button>

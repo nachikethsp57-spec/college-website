@@ -46,7 +46,7 @@ export default function Footer() {
               <span className="absolute -bottom-2 left-0 w-1/2 h-0.5 bg-accent"></span>
             </h3>
             <ul className="space-y-3">
-              <li><Link href="/about" className="text-slate-300 hover:text-accent transition-colors text-sm">About Us</Link></li>
+              <li><Link href="/alumni" className="text-slate-300 hover:text-accent transition-colors text-sm">About Us</Link></li>
               <li><Link href="/departments" className="text-slate-300 hover:text-accent transition-colors text-sm">Departments</Link></li>
               <li><Link href="/admissions" className="text-slate-300 hover:text-accent transition-colors text-sm">Admissions {currentYear}</Link></li>
               <li><Link href="/placements" className="text-slate-300 hover:text-accent transition-colors text-sm">Placements</Link></li>
