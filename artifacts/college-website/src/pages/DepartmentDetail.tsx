@@ -5,9 +5,11 @@ import { PageHeader } from "@/components/ui/PageHeader";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { departments } from "@/data/mock-data";
+import { useToast } from "@/hooks/use-toast";
 
 export default function DepartmentDetail() {
   const { id } = useParams<{ id: string }>();
+  const { toast } = useToast();
   const department = departments.find((d) => d.id === id);
 
   if (!department) {
@@ -97,7 +99,7 @@ export default function DepartmentDetail() {
                     Apply Now
                   </Button>
                 </Link>
-                <Button variant="outline" className="w-full mt-3 bg-transparent border-white/30 text-white hover:bg-white/10">
+                <Button onClick={() => toast({ title: "Download Requested", description: `The ${department.name} syllabus is being prepared. Please contact admissions@git.edu.in for the latest copy.` })} variant="outline" className="w-full mt-3 bg-transparent border-white/30 text-white hover:bg-white/10">
                   Download Syllabus
                 </Button>
               </CardContent>

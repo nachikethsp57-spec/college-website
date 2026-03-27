@@ -3,8 +3,18 @@ import { PageHeader } from "@/components/ui/PageHeader";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Download, Calendar, BookOpen, Award } from "lucide-react";
+import { useToast } from "@/hooks/use-toast";
 
 export default function Academics() {
+  const { toast } = useToast();
+
+  const handleDownload = (name: string) => {
+    toast({
+      title: "Download Requested",
+      description: `The ${name} is being prepared. Please contact admissions@git.edu.in for the latest copy.`,
+    });
+  };
+
   return (
     <Layout>
       <PageHeader 
@@ -43,7 +53,7 @@ export default function Academics() {
                 <div className="p-6 md:p-8 md:w-1/3 bg-slate-50 border-r border-slate-100">
                   <h3 className="text-2xl font-bold text-primary mb-2">Undergraduate (B.Tech)</h3>
                   <p className="text-sm text-slate-500 mb-4">4 Years • 8 Semesters</p>
-                  <Button variant="outline" className="w-full text-primary hover:bg-primary hover:text-white" size="sm">
+                  <Button onClick={() => handleDownload("B.Tech Curriculum PDF")} variant="outline" className="w-full text-primary hover:bg-primary hover:text-white" size="sm">
                     <Download className="mr-2 h-4 w-4" /> Curriculum PDF
                   </Button>
                 </div>
@@ -65,7 +75,7 @@ export default function Academics() {
                 <div className="p-6 md:p-8 md:w-1/3 bg-slate-50 border-r border-slate-100">
                   <h3 className="text-2xl font-bold text-primary mb-2">Postgraduate (M.Tech / MBA)</h3>
                   <p className="text-sm text-slate-500 mb-4">2 Years • 4 Semesters</p>
-                  <Button variant="outline" className="w-full text-accent border-accent hover:bg-accent hover:text-white" size="sm">
+                  <Button onClick={() => handleDownload("M.Tech / MBA Curriculum PDF")} variant="outline" className="w-full text-accent border-accent hover:bg-accent hover:text-white" size="sm">
                     <Download className="mr-2 h-4 w-4" /> Curriculum PDF
                   </Button>
                 </div>
@@ -112,7 +122,7 @@ export default function Academics() {
                   <span className="font-semibold">Jan 10</span>
                 </li>
               </ul>
-              <Button className="w-full bg-accent hover:bg-accent/90 text-white">
+              <Button onClick={() => handleDownload("Academic Calendar")} className="w-full bg-accent hover:bg-accent/90 text-white">
                 Download Full Calendar
               </Button>
             </CardContent>
