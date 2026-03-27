@@ -61,8 +61,6 @@ export default function Footer() {
               <span className="absolute -bottom-2 left-0 w-1/2 h-0.5 bg-accent"></span>
             </h3>
             <ul className="space-y-3">
-              <li><a href="#" className="text-slate-300 hover:text-accent transition-colors text-sm">Student Portal</a></li>
-              <li><a href="#" className="text-slate-300 hover:text-accent transition-colors text-sm">Faculty Login</a></li>
               <li><a href="#" className="text-slate-300 hover:text-accent transition-colors text-sm">Alumni Network</a></li>
               <li><a href="#" className="text-slate-300 hover:text-accent transition-colors text-sm">Library e-Resources</a></li>
               <li><a href="#" className="text-slate-300 hover:text-accent transition-colors text-sm">Academic Calendar</a></li>
